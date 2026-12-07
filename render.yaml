@@ -1,0 +1,6 @@
+services:
+  web:
+    build: .
+    command: npx serve -s .
+    ports:
+      - 8080:8080
